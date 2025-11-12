@@ -24,7 +24,7 @@ const UserButton = () => {
         <div className={cn("relative rounded-full")}>
           <Avatar>
             <AvatarImage src={user?.image!} alt={user?.name!} />
-            <AvatarFallback className="bg-red-500">
+            <AvatarFallback className="bg-[#2650cf]">
               <User className="text-white" />
             </AvatarFallback>
           </Avatar>

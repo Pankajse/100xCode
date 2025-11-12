@@ -34,31 +34,25 @@ export function Header() {
                     className="flex items-center gap-2 justify-center"
                   >
                     <Image
-                      src={"/logo.svg"}
+                      src={"/logo.png"}
                       alt="Logo"
-                      height={60}
-                      width={60}
+                      height={80}
+                      width={80}
                     />
 
-                    <span className="hidden sm:block font-extrabold text-lg">
-                      VibeCode Editor
-                    </span>
+                    {/* <span className="hidden sm:block font-extrabold text-lg">
+                      100xCode
+                    </span> */}
                   </Link>
                   <span className="text-zinc-300 dark:text-zinc-700">|</span>
                   {/* Desktop Navigation Links */}
-                  <div className="hidden sm:flex items-center gap-4">
+                  {/* <div className="hidden sm:flex items-center gap-4">
                     <Link
                       href="/docs/components/background-paths"
                       className="text-sm text-zinc-600 hover:text-zinc-900 dark:text-zinc-400 dark:hover:text-zinc-100 transition-colors"
                     >
                       Docs
                     </Link>
-                    {/* <Link
-                                            href="/pricing"
-                                            className="text-sm text-zinc-600 hover:text-zinc-900 dark:text-zinc-400 dark:hover:text-zinc-100 transition-colors"
-                                        >
-                                            Pricing
-                                        </Link> */}
                     <Link
                       href="https://codesnippetui.pro/templates?utm_source=codesnippetui.com&utm_medium=header"
                       target="_blank"
@@ -69,7 +63,7 @@ export function Header() {
                         New
                       </span>
                     </Link>
-                  </div>
+                  </div> */}
                 </div>
 
                 {/* Right side items */}
@@ -77,7 +71,7 @@ export function Header() {
                   <span className="text-zinc-300 dark:text-zinc-700">|</span>
                   {/* <HeaderPro /> */}
                   <ThemeToggle />
-                  <UserButton/>
+                  <UserButton />
                 </div>
 
                 {/* Mobile Navigation remains unchanged */}
@@ -95,7 +89,7 @@ export function Header() {
                     API
                   </Link>
                   <ThemeToggle />
-                  <UserButton/>
+                  <UserButton />
                 </div>
               </div>
             </div>
